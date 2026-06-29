@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flappy Bird</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+</head>
+<body>
+    <div class="game-shell">
+        <div class="game-panel">
+            <header class="game-header">
+                <h1>Flappy Bird</h1>
+                <p>Presiona Espacio o toca la pantalla para empezar.</p>
+            </header>
+            <div class="score-board">
+                <div class="score">Puntos: <span id="score">0</span></div>
+                <div class="best-score">Mejor: <span id="bestScore">0</span></div>
+            </div>
+            <div class="canvas-wrapper">
+                <canvas id="gameCanvas" width="480" height="640"></canvas>
+                <button id="restartBtn" class="game-over-button hidden">Volver a empezar</button>
+            </div>
+            <p class="game-note">Evita las tuberías y recoge tu mejor marca.</p>
+            <div class="controls-card" id="controlsCard">
+                <div class="controls-header">
+                    <h2>Controles</h2>
+                    <button class="controls-close" id="closeControlsBtn" aria-label="Cerrar controles">×</button>
+                </div>
+                <div class="controls-body">
+                    <p>Usa estos controles para jugar:</p>
+                    <ul>
+                        <li><strong>Espacio</strong> - Saltar</li>
+                        <li><strong>Clic / Tocar</strong> - Saltar</li>
+                        <li><strong>Reiniciar</strong> - Reiniciar partida</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='scripts/main.js') }}"></script>
+</body>
+</html>
